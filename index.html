@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bucket Storage — Penyimpanan Cloud Institusi Pendidikan</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+    <a class="brand" href="#/">
+        <span class="brand-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 0-9 6 6 0 0 0-11.5 1.5A4 4 0 0 0 6.5 19h11z"/></svg>
+        </span>
+        <span>
+            <strong>Bucket Storage</strong>
+            <small>Penyimpanan Cloud Institusi Pendidikan</small>
+        </span>
+    </a>
+    <form class="search-top" id="form-cari" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="input-cari" placeholder="Cari file berdasarkan nama di semua bucket..." aria-label="Cari file">
+        <button type="submit">Cari</button>
+    </form>
+    <span id="user-area"></span>
+</header>
+
+<main class="container" id="app">
+    <p class="empty">Memuat Bucket Storage...</p>
+</main>
+
+<footer class="footer">
+    <p>Bucket Storage &mdash; Universitas Pamulang</p>
+</footer>
+
+<script src="assets/seed-data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
